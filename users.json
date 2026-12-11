@@ -1,0 +1,25 @@
+{
+  "admin": {
+    "password": "fdb420b73cbe242bfcf946b4a5e095d711c891ed78e12a724b9878166a4068c8",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796969247.0497856
+  },
+  "hipi": {
+    "password": "354c3bc38039857c451f0e5add9b85fa073641cff5c5e62549ed74a9db6631e6",
+    "is_admin": false,
+    "credits": 9999995,
+    "guilds": [
+      {
+        "guild_id": "3108249896",
+        "clan_id": "3108249896",
+        "launch_id": "3108249896_1796969268340_1924",
+        "count": 4,
+        "region": "PK",
+        "at": 1796969268.341866
+      }
+    ],
+    "created": 1796969247.0923374
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "3107460221": {
+    "initial_total_glory": 281870,
+    "initial_weekly_glory": 50251,
+    "started_at": 1796912123.782062,
+    "history": [
+      {
+        "t": 1796912123,
+        "time": "20:15",
+        "total_glory": 281870,
+        "weekly_glory": 50251,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796912171,
+        "time": "20:16",
+        "total_glory": 281870,
+        "weekly_glory": 50251,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796912222,
+        "time": "20:17",
+        "total_glory": 281870,
+        "weekly_glory": 50251,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796912274,
+        "time": "20:17",
+        "total_glory": 281870,
+        "weekly_glory": 50251,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796912322,
+        "time": "20:18",
+        "total_glory": 281870,
+        "weekly_glory": 50251,
+        "weekly_gained": 0,
+        "total_gained": 0
+      }
+    ],
+    "last_info": {
+      "clan_id": "3107460221",
+      "clan_name": "JISAN11--22",
+      "captain_uid": 14579754751,
+      "level": 6,
+      "capacity": 45,
+      "member_count": 28,
+      "slogan": "Welcome!",
+      "region": "BD",
+      "honor_points": 202650,
+      "total_glory": 281870,
+      "weekly_glory": 50251,
+      "next_reward_at": 1797199200
+    }
+  },
+  "3108249896": {
+    "initial_total_glory": null,
+    "initial_weekly_glory": 0,
+    "started_at": 1796969286.1270413,
+    "history": [
+      {
+        "t": 1796969286,
+        "time": "11:38",
+        "total_glory": 0,
+        "weekly_glory": 0,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796969674,
+        "time": "11:44",
+        "total_glory": 0,
+        "weekly_glory": 0,
+        "weekly_gained": 0,
+        "total_gained": 0
+      }
+    ],
+    "last_info": {
+      "clan_id": "3108249896",
+      "clan_name": "Guild 3108249896",
+      "captain_uid": 0,
+      "level": 1,
+      "capacity": 55,
+      "member_count": 0,
+      "slogan": "",
+      "region": "PK",
+      "honor_points": 0,
+      "total_glory": 0,
+      "weekly_glory": 0,
+      "next_reward_at": 0
+    }
+  }
+}
